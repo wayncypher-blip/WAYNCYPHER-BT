@@ -1,0 +1,17 @@
+# Gradle & build outputs
+.gradle/
+build/
+*/build/
+dist-apk/
+captures/
+
+# Local IDE & environment files
+.idea/
+*.iml
+/local.properties
+.DS_Store
+
+# Release signing keys & passwords (store in GitHub Secrets instead)
+keystore.properties
+*.jks
+*.keystore
